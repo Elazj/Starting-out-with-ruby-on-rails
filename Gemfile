@@ -1,7 +1,8 @@
 source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
-gem "rails", "~> 8.0.2"
+# gem "rails", "~> 8.0.2"
+gem "rails", "~> 7.1.3"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
 gem "propshaft"
 # Use sqlite3 as the database for Active Record
@@ -63,3 +64,10 @@ group :test do
 end
 
 gem "ruby-lsp", "~> 0.25.0"
+
+gem "devise", "~> 4.9"
+
+
+gem "tailwindcss-ruby", "~> 4.1"
+
+gem "tailwindcss-rails"

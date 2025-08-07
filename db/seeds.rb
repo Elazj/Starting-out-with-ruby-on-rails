@@ -7,3 +7,10 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+user = User.where(email: "mahmudj931@gmail.com").first_or_initialize
+user.update!(
+  password: "password",
+  password_confirmation: "password"
+   # rubocop:disable Layout/TrailingWhitespace,Layout/CommentIndentation
+)

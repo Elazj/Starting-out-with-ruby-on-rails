@@ -63,7 +63,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "ruby-lsp", "~> 0.25.0"
+gem "ruby-lsp", "~> 0.26.2"
 
 gem "devise", "~> 4.9"
 
